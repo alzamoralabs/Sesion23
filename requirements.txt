@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain_ollama
+langchain_google_genai
+langgraph
+ipykernel
+python-dotenv
+deepagents
+markdownify
+rich

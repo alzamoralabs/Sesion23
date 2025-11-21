@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "human_in_the_loop": "./hitl_demo.py:agent"
+  },
+  "env": ".env"
+}
